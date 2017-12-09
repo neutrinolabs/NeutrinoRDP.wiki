@@ -15,7 +15,8 @@ libXdamage-devel libXv-devel libxkbfile-devel alsa-lib-devel cups-devel ffmpeg-d
 ```
 
 ## Get sources
- Clone NeutrinoRDP sources from GitHub repo: `git clone https://github.com/neutrinolabs/NeutrinoRDP.git`
+Clone NeutrinoRDP sources from GitHub repo: 
+```git clone https://github.com/neutrinolabs/NeutrinoRDP.git```
  
 ## Build
 ```bash
